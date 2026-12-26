@@ -1,0 +1,251 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Gender,Age,City,State,Area_Locality,Product_Category,Product_Name,Brand,Quantity,Unit_Price,Discount_Percent,Discount_Amount,Shipping_Cost,Total_Amount,Payment_Method,Order_Status,Delivery_Days,Customer_Rating,Month,Year
+ORD-1001,11-01-2025,CUST-072,Pankaj Rathore,Male,20,Agra,Uttar Pradesh,Shahganj,Groceries & Local Specialty,Organic Honey 500g,Dabur,5,320,20,320,40,1320,UPI,Delivered,1,5,1,2025
+ORD-1002,13-01-2025,CUST-014,Rahul Jain,Male,28,Agra,Uttar Pradesh,Raja Ki Mandi,Electronics,USB-C Fast Charger,OnePlus,1,999,10,99.9,50,949.1,Credit Card,Cancelled,,,1,2025
+ORD-1003,16-01-2025,CUST-017,Neha Chaudhary,Female,54,Agra,Uttar Pradesh,Shahganj,Home & Kitchen,Non-Stick Fry Pan,Hawkins,1,1099,15,164.85,40,974.15,UPI,Delivered,3,4,1,2025
+ORD-1004,17-01-2025,CUST-042,Kajal Agarwal,Female,61,Mathura,Uttar Pradesh,Civil Lines,Home & Kitchen,Electric Kettle 1.5L,Prestige,2,899,0,0,0,1798,Cash on Delivery,Delivered,4,3,1,2025
+ORD-1005,18-01-2025,CUST-058,Deepak Dubey,Male,26,Agra,Uttar Pradesh,Sikandra,Home & Kitchen,Mixer Grinder 500W,Bajaj,1,2499,10,249.9,0,2249.1,Net Banking,Delivered,2,4,1,2025
+ORD-1006,27-01-2025,CUST-072,Pankaj Rathore,Male,20,Agra,Uttar Pradesh,Shahganj,Electronics,USB-C Fast Charger,OnePlus,1,999,0,0,60,1059,Debit Card,Delivered,3,1,1,2025
+ORD-1007,30-01-2025,CUST-044,Ankit Chaudhary,Male,52,Etawah,Uttar Pradesh,Saifai,Electronics,Power Bank 20000mAh,Mi,1,1699,5,84.95,0,1614.05,UPI,Returned,4,1,1,2025
+ORD-1008,30-01-2025,CUST-035,Pooja Jain,Female,32,Gwalior,Madhya Pradesh,City Centre,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,1,380,10,38,50,392,Debit Card,Cancelled,,,1,2025
+ORD-1009,01-02-2025,CUST-083,Aarti Saxena,Female,45,Agra,Uttar Pradesh,Khandari,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,2,450,15,135,50,815,Debit Card,Delivered,2,5,2,2025
+ORD-1010,03-02-2025,CUST-036,Priya Jain,Female,55,Bharatpur,Rajasthan,Jawahar Nagar,Fashion,Women's Tote Bag,Baggit,2,1899,0,0,0,3798,UPI,Delivered,4,5,2,2025
+ORD-1011,07-02-2025,CUST-064,Deepak Gupta,Male,24,Mathura,Uttar Pradesh,Civil Lines,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,1,380,15,57,60,383,UPI,Delivered,6,5,2,2025
+ORD-1012,12-02-2025,CUST-115,Divya Chaudhary,Female,47,Aligarh,Uttar Pradesh,Sasni Gate,Beauty & Personal Care,Sunscreen SPF 50,Derma Co,4,499,5,99.8,0,1896.2,UPI,Shipped,2,,2,2025
+ORD-1013,13-02-2025,CUST-111,Priya Dubey,Female,39,Agra,Uttar Pradesh,Lohamandi,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,1,420,25,105,40,355,Debit Card,Cancelled,,,2,2025
+ORD-1014,21-02-2025,CUST-003,Aarav Verma,Male,31,Hathras,Uttar Pradesh,Sadabad,Electronics,LED Desk Lamp,Philips,1,1199,25,299.75,50,949.25,Credit Card,Delivered,3,5,2,2025
+ORD-1015,22-02-2025,CUST-112,Harsh Singh,Male,57,Agra,Uttar Pradesh,Bodla,Home & Kitchen,Non-Stick Fry Pan,Hawkins,1,1099,15,164.85,60,994.15,UPI,Delivered,2,1,2,2025
+ORD-1016,23-02-2025,CUST-011,Pankaj Verma,Male,32,Agra,Uttar Pradesh,Tajganj,Fashion,Men's Casual Shirt,Peter England,1,1199,25,299.75,40,939.25,UPI,Cancelled,,,2,2025
+ORD-1017,25-02-2025,CUST-006,Rahul Chauhan,Male,39,Agra,Uttar Pradesh,Sikandra,Electronics,USB-C Fast Charger,OnePlus,3,999,15,449.55,0,2547.45,Credit Card,Delivered,2,4,2,2025
+ORD-1018,05-03-2025,CUST-020,Nidhi Dubey,Female,41,Agra,Uttar Pradesh,Dayalbagh,Fashion,Denim Jeans,Levi's,2,2299,0,0,0,4598,Cash on Delivery,Cancelled,,,3,2025
+ORD-1019,07-03-2025,CUST-015,Komal Jain,Female,61,Agra,Uttar Pradesh,Shahganj,Electronics,Power Bank 20000mAh,Mi,1,1699,5,84.95,0,1614.05,UPI,Delivered,2,4,3,2025
+ORD-1020,13-03-2025,CUST-111,Priya Dubey,Female,39,Agra,Uttar Pradesh,Lohamandi,Home & Kitchen,Non-Stick Fry Pan,Hawkins,2,1099,15,329.7,0,1868.3,Credit Card,Delivered,2,4,3,2025
+ORD-1021,17-03-2025,CUST-021,Siddharth Khandelwal,Male,23,Firozabad,Uttar Pradesh,Sadar Bazaar,Electronics,Power Bank 20000mAh,Mi,1,1699,10,169.9,0,1529.1,UPI,Cancelled,,,3,2025
+ORD-1022,19-03-2025,CUST-060,Vikram Chaudhary,Male,50,Agra,Uttar Pradesh,Sikandra,Electronics,Smart Watch,Noise,4,2499,0,0,0,9996,Credit Card,Delivered,1,4,3,2025
+ORD-1023,21-03-2025,CUST-059,Divya Verma,Female,18,Agra,Uttar Pradesh,Raja Ki Mandi,Fashion,Running Shoes,Campus,2,1599,10,319.8,0,2878.2,Debit Card,Delivered,3,1,3,2025
+ORD-1024,24-03-2025,CUST-010,Aarti Chaudhary,Female,22,Aligarh,Uttar Pradesh,Civil Lines,Electronics,Bluetooth Speaker,JBL,1,1999,15,299.85,0,1699.15,UPI,Shipped,2,,3,2025
+ORD-1025,24-03-2025,CUST-057,Komal Chaudhary,Female,60,Agra,Uttar Pradesh,Shahganj,Fashion,Leather Wallet,WildHorn,2,699,5,69.9,40,1368.1,UPI,Delivered,2,4,3,2025
+ORD-1026,25-03-2025,CUST-087,Meera Chauhan,Female,38,Hathras,Uttar Pradesh,Mursan Gate,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,1,699,5,34.95,50,714.05,Debit Card,Cancelled,,,3,2025
+ORD-1027,29-03-2025,CUST-107,Nitin Dubey,Male,55,Mathura,Uttar Pradesh,Civil Lines,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,1,450,0,0,50,500,UPI,Delivered,2,4,3,2025
+ORD-1028,03-04-2025,CUST-096,Mohit Khandelwal,Male,43,Mathura,Uttar Pradesh,Krishna Nagar,Electronics,Power Bank 20000mAh,Mi,2,1699,15,509.7,0,2888.3,Cash on Delivery,Delivered,2,5,4,2025
+ORD-1029,10-04-2025,CUST-081,Divya Sharma,Female,25,Dholpur,Rajasthan,Purani Chhavni,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,3,599,15,269.55,0,1527.45,UPI,Delivered,4,3,4,2025
+ORD-1030,12-04-2025,CUST-095,Arjun Verma,Male,47,Hathras,Uttar Pradesh,Mursan Gate,Fashion,Men's Casual Shirt,Peter England,1,1199,20,239.8,60,1019.2,UPI,Delivered,3,5,4,2025
+ORD-1031,13-04-2025,CUST-043,Rohan Dubey,Male,39,Agra,Uttar Pradesh,Tajganj,Home & Kitchen,Cotton Bedsheet Set,Bombay Dyeing,1,1299,5,64.95,40,1274.05,UPI,Cancelled,,,4,2025
+ORD-1032,17-04-2025,CUST-046,Vikram Bansal,Male,53,Aligarh,Uttar Pradesh,Civil Lines,Electronics,USB-C Fast Charger,OnePlus,1,999,10,99.9,60,959.1,Debit Card,Delivered,3,5,4,2025
+ORD-1033,18-04-2025,CUST-086,Karan Saxena,Male,60,Agra,Uttar Pradesh,Tajganj,Home & Kitchen,Electric Kettle 1.5L,Prestige,1,899,10,89.9,50,859.1,Debit Card,Delivered,2,3,4,2025
+ORD-1034,19-04-2025,CUST-109,Swati Chauhan,Female,52,Agra,Uttar Pradesh,Bodla,Home & Kitchen,Electric Kettle 1.5L,Prestige,1,899,10,89.9,50,859.1,UPI,Delivered,3,5,4,2025
+ORD-1035,28-04-2025,CUST-038,Karan Verma,Male,50,Agra,Uttar Pradesh,Dayalbagh,Home & Kitchen,Cotton Bedsheet Set,Bombay Dyeing,1,1299,20,259.8,40,1079.2,UPI,Delivered,2,5,4,2025
+ORD-1036,28-04-2025,CUST-078,Aarti Mishra,Female,32,Agra,Uttar Pradesh,Dayalbagh,Electronics,LED Desk Lamp,Philips,1,1199,20,239.8,40,999.2,UPI,Delivered,2,5,4,2025
+ORD-1037,29-04-2025,CUST-064,Deepak Gupta,Male,24,Mathura,Uttar Pradesh,Civil Lines,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,2,450,15,135,40,805,Debit Card,Delivered,6,5,4,2025
+ORD-1038,04-05-2025,CUST-077,Ananya Khandelwal,Female,32,Hathras,Uttar Pradesh,Sadabad,Home & Kitchen,Insulated Water Bottle,Milton,2,649,0,0,40,1338,Cash on Delivery,Delivered,4,3,5,2025
+ORD-1039,10-05-2025,CUST-007,Ankit Saxena,Male,24,Agra,Uttar Pradesh,Tajganj,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,5,420,20,420,0,1680,Cash on Delivery,Delivered,3,4,5,2025
+ORD-1040,10-05-2025,CUST-090,Meera Chaudhary,Female,45,Mathura,Uttar Pradesh,Maholi Road,Fashion,Women's Tote Bag,Baggit,1,1899,5,94.95,0,1804.05,UPI,Delivered,5,5,5,2025
+ORD-1041,10-05-2025,CUST-009,Harsh Gupta,Male,42,Firozabad,Uttar Pradesh,Sadar Bazaar,Beauty & Personal Care,Beard Trimmer,Mi,2,1399,0,0,0,2798,UPI,Delivered,6,5,5,2025
+ORD-1042,15-05-2025,CUST-047,Gaurav Sharma,Male,23,Agra,Uttar Pradesh,Dayalbagh,Electronics,Wireless Earbuds,boAt,2,1299,5,129.9,0,2468.1,Cash on Delivery,Shipped,3,,5,2025
+ORD-1043,24-05-2025,CUST-015,Komal Jain,Female,61,Agra,Uttar Pradesh,Shahganj,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,1,450,25,112.5,40,377.5,Credit Card,Delivered,2,4,5,2025
+ORD-1044,26-05-2025,CUST-106,Divya Bansal,Female,44,Agra,Uttar Pradesh,Sanjay Place,Electronics,Wireless Earbuds,boAt,2,1299,15,389.7,0,2208.3,Debit Card,Returned,2,1,5,2025
+ORD-1045,29-05-2025,CUST-071,Yash Singh,Male,45,Hathras,Uttar Pradesh,Sadabad,Electronics,Power Bank 20000mAh,Mi,1,1699,10,169.9,0,1529.1,UPI,Delivered,3,4,5,2025
+ORD-1046,02-06-2025,CUST-020,Nidhi Dubey,Female,41,Agra,Uttar Pradesh,Dayalbagh,Electronics,LED Desk Lamp,Philips,1,1199,0,0,60,1259,Debit Card,Delivered,2,4,6,2025
+ORD-1047,02-06-2025,CUST-063,Gaurav Mishra,Male,60,Bharatpur,Rajasthan,Ranjit Nagar,Electronics,Power Bank 20000mAh,Mi,1,1699,0,0,0,1699,UPI,Delivered,6,4,6,2025
+ORD-1048,06-06-2025,CUST-078,Aarti Mishra,Female,32,Agra,Uttar Pradesh,Dayalbagh,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,2,450,10,90,40,850,UPI,Delivered,3,4,6,2025
+ORD-1049,20-06-2025,CUST-057,Komal Chaudhary,Female,60,Agra,Uttar Pradesh,Shahganj,Electronics,Wireless Mouse,Logitech,1,799,15,119.85,50,729.15,Cash on Delivery,Delivered,1,5,6,2025
+ORD-1050,22-06-2025,CUST-043,Rohan Dubey,Male,39,Agra,Uttar Pradesh,Tajganj,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,3,599,15,269.55,0,1527.45,Credit Card,Shipped,1,,6,2025
+ORD-1051,29-06-2025,CUST-098,Siddharth Bansal,Male,21,Mathura,Uttar Pradesh,Maholi Road,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,1,420,10,42,60,438,UPI,Returned,5,3,6,2025
+ORD-1052,03-07-2025,CUST-047,Gaurav Sharma,Male,23,Agra,Uttar Pradesh,Dayalbagh,Electronics,Bluetooth Speaker,JBL,5,1999,15,1499.25,0,8495.75,Credit Card,Delivered,1,4,7,2025
+ORD-1053,04-07-2025,CUST-088,Kavita Chaudhary,Female,44,Aligarh,Uttar Pradesh,Dodhpur,Home & Kitchen,Electric Kettle 1.5L,Prestige,4,899,15,539.4,0,3056.6,UPI,Delivered,3,5,7,2025
+ORD-1054,05-07-2025,CUST-001,Aarav Tiwari,Male,33,Mathura,Uttar Pradesh,Krishna Nagar,Home & Kitchen,Electric Kettle 1.5L,Prestige,3,899,10,269.7,0,2427.3,Debit Card,Delivered,6,5,7,2025
+ORD-1055,12-07-2025,CUST-007,Ankit Saxena,Male,24,Agra,Uttar Pradesh,Tajganj,Groceries & Local Specialty,Organic Honey 500g,Dabur,1,320,20,64,50,306,Credit Card,Delivered,3,4,7,2025
+ORD-1056,13-07-2025,CUST-112,Harsh Singh,Male,57,Agra,Uttar Pradesh,Bodla,Electronics,Wireless Mouse,Logitech,1,799,10,79.9,40,759.1,Cash on Delivery,Delivered,3,4,7,2025
+ORD-1057,14-07-2025,CUST-036,Priya Jain,Female,55,Bharatpur,Rajasthan,Jawahar Nagar,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,5,450,15,337.5,0,1912.5,UPI,Delivered,5,5,7,2025
+ORD-1058,14-07-2025,CUST-082,Deepak Agarwal,Male,24,Aligarh,Uttar Pradesh,Quarsi,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,1,799,10,79.9,50,769.1,UPI,Delivered,3,3,7,2025
+ORD-1059,18-07-2025,CUST-107,Nitin Dubey,Male,55,Mathura,Uttar Pradesh,Civil Lines,Electronics,Bluetooth Speaker,JBL,1,1999,5,99.95,0,1899.05,Credit Card,Delivered,3,5,7,2025
+ORD-1060,22-07-2025,CUST-085,Priya Chaudhary,Female,41,Agra,Uttar Pradesh,Lohamandi,Fashion,Denim Jeans,Levi's,1,2299,15,344.85,0,1954.15,Credit Card,Delivered,1,5,7,2025
+ORD-1061,23-07-2025,CUST-092,Sneha Verma,Female,36,Aligarh,Uttar Pradesh,Quarsi,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,1,450,0,0,60,510,Credit Card,Returned,3,1,7,2025
+ORD-1062,09-08-2025,CUST-093,Neha Jain,Female,61,Hathras,Uttar Pradesh,Sikandra Rao,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,5,420,25,525,0,1575,Cash on Delivery,Delivered,5,5,8,2025
+ORD-1063,12-08-2025,CUST-073,Manish Gupta,Male,40,Agra,Uttar Pradesh,Bodla,Beauty & Personal Care,Sunscreen SPF 50,Derma Co,4,499,5,99.8,0,1896.2,UPI,Delivered,3,4,8,2025
+ORD-1064,19-08-2025,CUST-012,Komal Bansal,Female,58,Gwalior,Madhya Pradesh,Morar,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,2,599,0,0,50,1248,Cash on Delivery,Cancelled,,,8,2025
+ORD-1065,19-08-2025,CUST-070,Amit Verma,Male,62,Mainpuri,Uttar Pradesh,Civil Lines,Electronics,Wireless Mouse,Logitech,1,799,0,0,40,839,Credit Card,Delivered,4,3,8,2025
+ORD-1066,20-08-2025,CUST-074,Kavita Jain,Female,28,Bharatpur,Rajasthan,Jawahar Nagar,Electronics,LED Desk Lamp,Philips,1,1199,10,119.9,50,1129.1,UPI,Delivered,6,1,8,2025
+ORD-1067,22-08-2025,CUST-114,Harsh Yadav,Male,21,Bharatpur,Rajasthan,Kumher Gate,Electronics,Power Bank 20000mAh,Mi,1,1699,5,84.95,0,1614.05,Credit Card,Shipped,3,,8,2025
+ORD-1068,23-08-2025,CUST-012,Komal Bansal,Female,58,Gwalior,Madhya Pradesh,Morar,Fashion,Women's Tote Bag,Baggit,3,1899,10,569.7,0,5127.3,UPI,Cancelled,,,8,2025
+ORD-1069,24-08-2025,CUST-100,Kajal Chauhan,Female,53,Agra,Uttar Pradesh,Raja Ki Mandi,Electronics,USB-C Fast Charger,OnePlus,1,999,0,0,50,1049,Debit Card,Delivered,1,3,8,2025
+ORD-1070,25-08-2025,CUST-033,Nidhi Chaudhary,Female,52,Agra,Uttar Pradesh,Dayalbagh,Home & Kitchen,Mixer Grinder 500W,Bajaj,1,2499,10,249.9,0,2249.1,UPI,Delivered,3,5,8,2025
+ORD-1071,26-08-2025,CUST-019,Deepak Singh,Male,33,Mathura,Uttar Pradesh,Civil Lines,Fashion,Denim Jeans,Levi's,2,2299,5,229.9,0,4368.1,UPI,Delivered,4,5,8,2025
+ORD-1072,27-08-2025,CUST-105,Kavita Chaudhary,Female,22,Etawah,Uttar Pradesh,Saifai,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,2,699,10,139.8,40,1298.2,Credit Card,Delivered,6,3,8,2025
+ORD-1073,28-08-2025,CUST-050,Komal Bansal,Female,36,Agra,Uttar Pradesh,Lohamandi,Electronics,LED Desk Lamp,Philips,3,1199,0,0,0,3597,UPI,Delivered,2,4,8,2025
+ORD-1074,28-08-2025,CUST-087,Meera Chauhan,Female,38,Hathras,Uttar Pradesh,Mursan Gate,Beauty & Personal Care,Sunscreen SPF 50,Derma Co,1,499,0,0,40,539,UPI,Delivered,6,2,8,2025
+ORD-1075,29-08-2025,CUST-009,Harsh Gupta,Male,42,Firozabad,Uttar Pradesh,Sadar Bazaar,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,3,699,0,0,0,2097,UPI,Delivered,3,5,8,2025
+ORD-1076,04-09-2025,CUST-088,Kavita Chaudhary,Female,44,Aligarh,Uttar Pradesh,Dodhpur,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,3,420,0,0,60,1320,Cash on Delivery,Cancelled,,,9,2025
+ORD-1077,04-09-2025,CUST-098,Siddharth Bansal,Male,21,Mathura,Uttar Pradesh,Maholi Road,Beauty & Personal Care,Sunscreen SPF 50,Derma Co,1,499,0,0,60,559,Credit Card,Returned,5,2,9,2025
+ORD-1078,12-09-2025,CUST-011,Pankaj Verma,Male,32,Agra,Uttar Pradesh,Tajganj,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,1,599,15,89.85,60,569.15,UPI,Delivered,2,5,9,2025
+ORD-1079,14-09-2025,CUST-070,Amit Verma,Male,62,Mainpuri,Uttar Pradesh,Civil Lines,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,4,380,25,380,40,1180,UPI,Delivered,2,5,9,2025
+ORD-1080,16-09-2025,CUST-007,Ankit Saxena,Male,24,Agra,Uttar Pradesh,Tajganj,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,2,420,5,42,40,838,Debit Card,Delivered,1,4,9,2025
+ORD-1081,19-09-2025,CUST-059,Divya Verma,Female,18,Agra,Uttar Pradesh,Raja Ki Mandi,Electronics,Wireless Mouse,Logitech,1,799,5,39.95,40,799.05,Credit Card,Cancelled,,,9,2025
+ORD-1082,19-09-2025,CUST-086,Karan Saxena,Male,60,Agra,Uttar Pradesh,Tajganj,Home & Kitchen,Non-Stick Fry Pan,Hawkins,1,1099,25,274.75,40,864.25,UPI,Delivered,3,5,9,2025
+ORD-1083,20-09-2025,CUST-019,Deepak Singh,Male,33,Mathura,Uttar Pradesh,Civil Lines,Electronics,Smart Watch,Noise,2,2499,10,499.8,0,4498.2,Debit Card,Delivered,3,4,9,2025
+ORD-1084,28-09-2025,CUST-002,Amit Verma,Male,55,Gwalior,Madhya Pradesh,Thatipur,Fashion,Leather Wallet,WildHorn,1,699,10,69.9,40,669.1,UPI,Delivered,5,5,9,2025
+ORD-1085,29-09-2025,CUST-061,Yash Verma,Male,33,Mathura,Uttar Pradesh,Dampier Nagar,Electronics,Bluetooth Speaker,JBL,1,1999,0,0,0,1999,Cash on Delivery,Delivered,6,4,9,2025
+ORD-1086,02-10-2025,CUST-076,Deepak Yadav,Male,62,Hathras,Uttar Pradesh,Sasni,Home & Kitchen,Non-Stick Fry Pan,Hawkins,1,1099,0,0,40,1139,Debit Card,Delivered,2,3,10,2025
+ORD-1087,07-10-2025,CUST-065,Deepak Mishra,Male,56,Agra,Uttar Pradesh,Dayalbagh,Electronics,LED Desk Lamp,Philips,3,1199,10,359.7,0,3237.3,Cash on Delivery,Shipped,2,,10,2025
+ORD-1088,09-10-2025,CUST-051,Kavita Chaudhary,Female,36,Gwalior,Madhya Pradesh,Lashkar,Electronics,Wireless Earbuds,boAt,1,1299,20,259.8,60,1099.2,Net Banking,Delivered,2,4,10,2025
+ORD-1089,11-10-2025,CUST-001,Aarav Tiwari,Male,33,Mathura,Uttar Pradesh,Krishna Nagar,Electronics,LED Desk Lamp,Philips,1,1199,15,179.85,40,1059.15,UPI,Delivered,3,5,10,2025
+ORD-1090,12-10-2025,CUST-118,Shruti Verma,Female,59,Agra,Uttar Pradesh,Sanjay Place,Beauty & Personal Care,Hair Dryer 1200W,Philips,1,1149,5,57.45,60,1151.55,UPI,Delivered,2,5,10,2025
+ORD-1091,14-10-2025,CUST-044,Ankit Chaudhary,Male,52,Etawah,Uttar Pradesh,Saifai,Electronics,USB-C Fast Charger,OnePlus,2,999,5,99.9,0,1898.1,UPI,Delivered,4,3,10,2025
+ORD-1092,17-10-2025,CUST-037,Vikram Agarwal,Male,32,Agra,Uttar Pradesh,Tajganj,Electronics,Wireless Mouse,Logitech,3,799,15,359.55,0,2037.45,UPI,Delivered,2,5,10,2025
+ORD-1093,26-10-2025,CUST-120,Suresh Khandelwal,Male,60,Firozabad,Uttar Pradesh,Sadar Bazaar,Fashion,Leather Wallet,WildHorn,1,699,10,69.9,60,689.1,UPI,Delivered,4,5,10,2025
+ORD-1094,26-10-2025,CUST-061,Yash Verma,Male,33,Mathura,Uttar Pradesh,Dampier Nagar,Electronics,Wireless Earbuds,boAt,3,1299,10,389.7,0,3507.3,UPI,Delivered,3,5,10,2025
+ORD-1095,02-11-2025,CUST-037,Vikram Agarwal,Male,32,Agra,Uttar Pradesh,Tajganj,Home & Kitchen,Insulated Water Bottle,Milton,2,649,5,64.9,60,1293.1,Net Banking,Delivered,3,3,11,2025
+ORD-1096,05-11-2025,CUST-027,Siddharth Gupta,Male,58,Agra,Uttar Pradesh,Sikandra,Fashion,Men's Casual Shirt,Peter England,1,1199,10,119.9,40,1119.1,Debit Card,Delivered,2,3,11,2025
+ORD-1097,11-11-2025,CUST-022,Suresh Yadav,Male,61,Agra,Uttar Pradesh,Lohamandi,Fashion,Leather Wallet,WildHorn,3,699,0,0,0,2097,Net Banking,Delivered,3,5,11,2025
+ORD-1098,13-11-2025,CUST-090,Meera Chaudhary,Female,45,Mathura,Uttar Pradesh,Maholi Road,Home & Kitchen,Non-Stick Fry Pan,Hawkins,3,1099,5,164.85,0,3132.15,Cash on Delivery,Delivered,4,5,11,2025
+ORD-1099,14-11-2025,CUST-112,Harsh Singh,Male,57,Agra,Uttar Pradesh,Bodla,Home & Kitchen,Air Tight Container Set,Cello,2,799,20,319.6,50,1328.4,UPI,Delivered,1,5,11,2025
+ORD-1100,17-11-2025,CUST-013,Yash Rathore,Male,31,Bharatpur,Rajasthan,Kumher Gate,Electronics,Power Bank 20000mAh,Mi,3,1699,10,509.7,0,4587.3,UPI,Delivered,4,5,11,2025
+ORD-1101,19-11-2025,CUST-012,Komal Bansal,Female,58,Gwalior,Madhya Pradesh,Morar,Beauty & Personal Care,Beard Trimmer,Mi,2,1399,15,419.7,0,2378.3,UPI,Delivered,4,1,11,2025
+ORD-1102,20-11-2025,CUST-025,Divya Gupta,Female,36,Mathura,Uttar Pradesh,Govardhan,Fashion,Cotton Kurta Set,Fabindia,1,1499,10,149.9,60,1409.1,Cash on Delivery,Delivered,6,5,11,2025
+ORD-1103,21-11-2025,CUST-049,Ananya Yadav,Female,42,Firozabad,Uttar Pradesh,Sadar Bazaar,Fashion,Women's Tote Bag,Baggit,2,1899,20,759.6,0,3038.4,Debit Card,Delivered,5,5,11,2025
+ORD-1104,22-11-2025,CUST-006,Rahul Chauhan,Male,39,Agra,Uttar Pradesh,Sikandra,Electronics,Wireless Mouse,Logitech,1,799,10,79.9,50,769.1,UPI,Delivered,3,3,11,2025
+ORD-1105,27-11-2025,CUST-095,Arjun Verma,Male,47,Hathras,Uttar Pradesh,Mursan Gate,Home & Kitchen,Insulated Water Bottle,Milton,1,649,25,162.25,50,536.75,Net Banking,Delivered,2,4,11,2025
+ORD-1106,29-11-2025,CUST-006,Rahul Chauhan,Male,39,Agra,Uttar Pradesh,Sikandra,Home & Kitchen,Mixer Grinder 500W,Bajaj,1,2499,5,124.95,0,2374.05,UPI,Cancelled,,,11,2025
+ORD-1107,29-11-2025,CUST-093,Neha Jain,Female,61,Hathras,Uttar Pradesh,Sikandra Rao,Electronics,LED Desk Lamp,Philips,1,1199,20,239.8,60,1019.2,Cash on Delivery,Delivered,6,4,11,2025
+ORD-1108,02-12-2025,CUST-038,Karan Verma,Male,50,Agra,Uttar Pradesh,Dayalbagh,Electronics,Wireless Earbuds,boAt,2,1299,10,259.8,0,2338.2,Credit Card,Cancelled,,,12,2025
+ORD-1109,03-12-2025,CUST-110,Arjun Jain,Male,35,Agra,Uttar Pradesh,Lohamandi,Fashion,Women's Tote Bag,Baggit,1,1899,15,284.85,0,1614.15,Credit Card,Delivered,3,5,12,2025
+ORD-1110,13-12-2025,CUST-112,Harsh Singh,Male,57,Agra,Uttar Pradesh,Bodla,Electronics,LED Desk Lamp,Philips,3,1199,25,899.25,0,2697.75,Credit Card,Delivered,1,4,12,2025
+ORD-1111,16-12-2025,CUST-059,Divya Verma,Female,18,Agra,Uttar Pradesh,Raja Ki Mandi,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,2,380,0,0,50,810,Debit Card,Delivered,2,1,12,2025
+ORD-1112,18-12-2025,CUST-014,Rahul Jain,Male,28,Agra,Uttar Pradesh,Raja Ki Mandi,Electronics,Wireless Mouse,Logitech,1,799,0,0,40,839,Debit Card,Delivered,3,4,12,2025
+ORD-1113,20-12-2025,CUST-015,Komal Jain,Female,61,Agra,Uttar Pradesh,Shahganj,Fashion,Denim Jeans,Levi's,1,2299,20,459.8,0,1839.2,Credit Card,Delivered,1,4,12,2025
+ORD-1114,20-12-2025,CUST-062,Sneha Bansal,Female,52,Agra,Uttar Pradesh,Sikandra,Electronics,Bluetooth Speaker,JBL,4,1999,0,0,0,7996,Credit Card,Delivered,3,5,12,2025
+ORD-1115,27-12-2025,CUST-008,Pooja Rathore,Female,40,Dholpur,Rajasthan,Purani Chhavni,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,2,799,5,79.9,0,1518.1,Debit Card,Delivered,2,4,12,2025
+ORD-1116,03-01-2026,CUST-038,Karan Verma,Male,50,Agra,Uttar Pradesh,Dayalbagh,Home & Kitchen,Non-Stick Fry Pan,Hawkins,1,1099,10,109.9,50,1039.1,Net Banking,Delivered,1,4,1,2026
+ORD-1117,06-01-2026,CUST-100,Kajal Chauhan,Female,53,Agra,Uttar Pradesh,Raja Ki Mandi,Electronics,USB-C Fast Charger,OnePlus,1,999,10,99.9,60,959.1,UPI,Cancelled,,,1,2026
+ORD-1118,06-01-2026,CUST-118,Shruti Verma,Female,59,Agra,Uttar Pradesh,Sanjay Place,Home & Kitchen,Mixer Grinder 500W,Bajaj,1,2499,20,499.8,0,1999.2,Debit Card,Delivered,2,3,1,2026
+ORD-1119,07-01-2026,CUST-110,Arjun Jain,Male,35,Agra,Uttar Pradesh,Lohamandi,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,1,450,20,90,60,420,Credit Card,Returned,4,2,1,2026
+ORD-1120,13-01-2026,CUST-033,Nidhi Chaudhary,Female,52,Agra,Uttar Pradesh,Dayalbagh,Beauty & Personal Care,Hair Dryer 1200W,Philips,3,1149,0,0,0,3447,Credit Card,Delivered,3,3,1,2026
+ORD-1121,13-01-2026,CUST-008,Pooja Rathore,Female,40,Dholpur,Rajasthan,Purani Chhavni,Home & Kitchen,Non-Stick Fry Pan,Hawkins,1,1099,10,109.9,40,1029.1,UPI,Returned,2,2,1,2026
+ORD-1122,17-01-2026,CUST-096,Mohit Khandelwal,Male,43,Mathura,Uttar Pradesh,Krishna Nagar,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,1,380,25,95,60,345,UPI,Cancelled,,,1,2026
+ORD-1123,26-01-2026,CUST-117,Arjun Sharma,Male,52,Bharatpur,Rajasthan,Ranjit Nagar,Fashion,Denim Jeans,Levi's,2,2299,0,0,0,4598,UPI,Delivered,3,2,1,2026
+ORD-1124,26-01-2026,CUST-075,Priya Yadav,Female,39,Aligarh,Uttar Pradesh,Dodhpur,Home & Kitchen,Air Tight Container Set,Cello,1,799,10,79.9,50,769.1,Credit Card,Delivered,2,5,1,2026
+ORD-1125,26-01-2026,CUST-031,Vikram Khandelwal,Male,22,Firozabad,Uttar Pradesh,Jalesar Road,Electronics,USB-C Fast Charger,OnePlus,1,999,0,0,50,1049,Credit Card,Delivered,6,2,1,2026
+ORD-1126,29-01-2026,CUST-026,Harsh Sharma,Male,34,Bharatpur,Rajasthan,Sewar,Home & Kitchen,Cotton Bedsheet Set,Bombay Dyeing,1,1299,15,194.85,40,1144.15,UPI,Cancelled,,,1,2026
+ORD-1127,02-02-2026,CUST-018,Arjun Dubey,Male,59,Firozabad,Uttar Pradesh,Shikohabad,Electronics,Power Bank 20000mAh,Mi,1,1699,0,0,0,1699,Net Banking,Returned,4,1,2,2026
+ORD-1128,09-02-2026,CUST-029,Karan Khandelwal,Male,19,Firozabad,Uttar Pradesh,Sadar Bazaar,Electronics,USB-C Fast Charger,OnePlus,1,999,10,99.9,40,939.1,UPI,Shipped,1,,2,2026
+ORD-1129,12-02-2026,CUST-089,Pankaj Dubey,Male,53,Etawah,Uttar Pradesh,Civil Lines,Fashion,Women's Tote Bag,Baggit,4,1899,5,379.8,0,7216.2,Cash on Delivery,Delivered,2,4,2,2026
+ORD-1130,15-02-2026,CUST-085,Priya Chaudhary,Female,41,Agra,Uttar Pradesh,Lohamandi,Home & Kitchen,Insulated Water Bottle,Milton,2,649,20,259.6,40,1078.4,UPI,Delivered,2,1,2,2026
+ORD-1131,15-02-2026,CUST-085,Priya Chaudhary,Female,41,Agra,Uttar Pradesh,Lohamandi,Electronics,Wireless Earbuds,boAt,1,1299,0,0,40,1339,UPI,Cancelled,,,2,2026
+ORD-1132,18-02-2026,CUST-015,Komal Jain,Female,61,Agra,Uttar Pradesh,Shahganj,Fashion,Leather Wallet,WildHorn,2,699,5,69.9,40,1368.1,Credit Card,Cancelled,,,2,2026
+ORD-1133,19-02-2026,CUST-029,Karan Khandelwal,Male,19,Firozabad,Uttar Pradesh,Sadar Bazaar,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,2,380,10,76,50,734,Debit Card,Delivered,6,4,2,2026
+ORD-1134,21-02-2026,CUST-031,Vikram Khandelwal,Male,22,Firozabad,Uttar Pradesh,Jalesar Road,Fashion,Denim Jeans,Levi's,5,2299,25,2873.75,0,8621.25,Cash on Delivery,Delivered,6,4,2,2026
+ORD-1135,23-02-2026,CUST-001,Aarav Tiwari,Male,33,Mathura,Uttar Pradesh,Krishna Nagar,Electronics,Power Bank 20000mAh,Mi,2,1699,5,169.9,0,3228.1,Cash on Delivery,Delivered,6,3,2,2026
+ORD-1136,23-02-2026,CUST-045,Nitin Yadav,Male,35,Agra,Uttar Pradesh,Raja Ki Mandi,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,3,699,0,0,0,2097,Credit Card,Delivered,2,5,2,2026
+ORD-1137,01-03-2026,CUST-057,Komal Chaudhary,Female,60,Agra,Uttar Pradesh,Shahganj,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,1,699,0,0,40,739,Net Banking,Delivered,3,5,3,2026
+ORD-1138,01-03-2026,CUST-114,Harsh Yadav,Male,21,Bharatpur,Rajasthan,Kumher Gate,Fashion,Women's Tote Bag,Baggit,3,1899,15,854.55,0,4842.45,UPI,Shipped,1,,3,2026
+ORD-1139,02-03-2026,CUST-042,Kajal Agarwal,Female,61,Mathura,Uttar Pradesh,Civil Lines,Fashion,Men's Casual Shirt,Peter England,1,1199,5,59.95,40,1179.05,Debit Card,Delivered,3,5,3,2026
+ORD-1140,11-03-2026,CUST-085,Priya Chaudhary,Female,41,Agra,Uttar Pradesh,Lohamandi,Electronics,Power Bank 20000mAh,Mi,2,1699,10,339.8,0,3058.2,Cash on Delivery,Delivered,3,5,3,2026
+ORD-1141,12-03-2026,CUST-045,Nitin Yadav,Male,35,Agra,Uttar Pradesh,Raja Ki Mandi,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,2,799,15,239.7,50,1408.3,Cash on Delivery,Cancelled,,,3,2026
+ORD-1142,15-03-2026,CUST-069,Sneha Bansal,Female,53,Agra,Uttar Pradesh,Lohamandi,Electronics,Wireless Mouse,Logitech,2,799,10,159.8,50,1488.2,UPI,Delivered,1,3,3,2026
+ORD-1143,27-03-2026,CUST-020,Nidhi Dubey,Female,41,Agra,Uttar Pradesh,Dayalbagh,Home & Kitchen,Mixer Grinder 500W,Bajaj,4,2499,0,0,0,9996,Cash on Delivery,Delivered,2,5,3,2026
+ORD-1144,28-03-2026,CUST-101,Arjun Bansal,Male,34,Agra,Uttar Pradesh,Dayalbagh,Fashion,Cotton Kurta Set,Fabindia,4,1499,0,0,0,5996,UPI,Delivered,3,1,3,2026
+ORD-1145,31-03-2026,CUST-028,Suresh Rathore,Male,28,Firozabad,Uttar Pradesh,Jalesar Road,Fashion,Denim Jeans,Levi's,2,2299,20,919.6,0,3678.4,Debit Card,Delivered,3,1,3,2026
+ORD-1146,07-04-2026,CUST-036,Priya Jain,Female,55,Bharatpur,Rajasthan,Jawahar Nagar,Home & Kitchen,Electric Kettle 1.5L,Prestige,2,899,10,179.8,0,1618.2,UPI,Delivered,5,3,4,2026
+ORD-1147,08-04-2026,CUST-014,Rahul Jain,Male,28,Agra,Uttar Pradesh,Raja Ki Mandi,Fashion,Leather Wallet,WildHorn,1,699,10,69.9,40,669.1,Cash on Delivery,Delivered,3,5,4,2026
+ORD-1148,10-04-2026,CUST-046,Vikram Bansal,Male,53,Aligarh,Uttar Pradesh,Civil Lines,Fashion,Running Shoes,Campus,1,1599,0,0,0,1599,Credit Card,Delivered,4,4,4,2026
+ORD-1149,10-04-2026,CUST-106,Divya Bansal,Female,44,Agra,Uttar Pradesh,Sanjay Place,Home & Kitchen,Cotton Bedsheet Set,Bombay Dyeing,1,1299,5,64.95,50,1284.05,Net Banking,Delivered,3,4,4,2026
+ORD-1150,13-04-2026,CUST-068,Ananya Sharma,Female,39,Bharatpur,Rajasthan,Jawahar Nagar,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,5,599,0,0,0,2995,Cash on Delivery,Returned,3,1,4,2026
+ORD-1151,16-04-2026,CUST-082,Deepak Agarwal,Male,24,Aligarh,Uttar Pradesh,Quarsi,Beauty & Personal Care,Hair Dryer 1200W,Philips,2,1149,10,229.8,0,2068.2,UPI,Delivered,5,5,4,2026
+ORD-1152,18-04-2026,CUST-040,Shruti Khandelwal,Female,44,Mathura,Uttar Pradesh,Krishna Nagar,Fashion,Denim Jeans,Levi's,1,2299,0,0,0,2299,Debit Card,Delivered,2,4,4,2026
+ORD-1153,21-04-2026,CUST-064,Deepak Gupta,Male,24,Mathura,Uttar Pradesh,Civil Lines,Fashion,Leather Wallet,WildHorn,2,699,10,139.8,60,1318.2,Debit Card,Shipped,4,,4,2026
+ORD-1154,22-04-2026,CUST-116,Swati Tiwari,Female,44,Dholpur,Rajasthan,Purani Chhavni,Fashion,Running Shoes,Campus,1,1599,15,239.85,60,1419.15,Credit Card,Delivered,6,4,4,2026
+ORD-1155,25-04-2026,CUST-016,Manish Agarwal,Male,38,Agra,Uttar Pradesh,Lohamandi,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,2,699,10,139.8,60,1318.2,Debit Card,Delivered,2,5,4,2026
+ORD-1156,30-04-2026,CUST-048,Nitin Khandelwal,Male,48,Firozabad,Uttar Pradesh,Suhag Nagar,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,3,799,20,479.4,0,1917.6,Cash on Delivery,Delivered,6,4,4,2026
+ORD-1157,01-05-2026,CUST-119,Manish Chaudhary,Male,19,Etawah,Uttar Pradesh,Friends Colony,Fashion,Cotton Kurta Set,Fabindia,2,1499,5,149.9,0,2848.1,UPI,Returned,2,1,5,2026
+ORD-1158,06-05-2026,CUST-061,Yash Verma,Male,33,Mathura,Uttar Pradesh,Dampier Nagar,Home & Kitchen,Cotton Bedsheet Set,Bombay Dyeing,1,1299,0,0,50,1349,Debit Card,Delivered,3,4,5,2026
+ORD-1159,09-05-2026,CUST-033,Nidhi Chaudhary,Female,52,Agra,Uttar Pradesh,Dayalbagh,Fashion,Running Shoes,Campus,1,1599,5,79.95,0,1519.05,Credit Card,Delivered,3,4,5,2026
+ORD-1160,10-05-2026,CUST-054,Rahul Verma,Male,56,Etawah,Uttar Pradesh,Civil Lines,Electronics,Power Bank 20000mAh,Mi,1,1699,15,254.85,40,1484.15,Cash on Delivery,Delivered,5,4,5,2026
+ORD-1161,11-05-2026,CUST-028,Suresh Rathore,Male,28,Firozabad,Uttar Pradesh,Jalesar Road,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,2,699,5,69.9,60,1388.1,Cash on Delivery,Delivered,6,4,5,2026
+ORD-1162,11-05-2026,CUST-100,Kajal Chauhan,Female,53,Agra,Uttar Pradesh,Raja Ki Mandi,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,3,420,10,126,50,1184,UPI,Delivered,3,5,5,2026
+ORD-1163,15-05-2026,CUST-024,Priya Gupta,Female,61,Mathura,Uttar Pradesh,Maholi Road,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,2,380,15,114,50,696,Credit Card,Delivered,4,4,5,2026
+ORD-1164,17-05-2026,CUST-106,Divya Bansal,Female,44,Agra,Uttar Pradesh,Sanjay Place,Fashion,Cotton Kurta Set,Fabindia,1,1499,20,299.8,50,1249.2,Cash on Delivery,Delivered,2,5,5,2026
+ORD-1165,17-05-2026,CUST-107,Nitin Dubey,Male,55,Mathura,Uttar Pradesh,Civil Lines,Electronics,USB-C Fast Charger,OnePlus,2,999,0,0,0,1998,UPI,Delivered,5,5,5,2026
+ORD-1166,19-05-2026,CUST-082,Deepak Agarwal,Male,24,Aligarh,Uttar Pradesh,Quarsi,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,5,599,25,748.75,0,2246.25,Credit Card,Shipped,4,,5,2026
+ORD-1167,19-05-2026,CUST-052,Gaurav Agarwal,Male,38,Hathras,Uttar Pradesh,Sasni,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,1,450,25,112.5,60,397.5,Cash on Delivery,Delivered,2,2,5,2026
+ORD-1168,23-05-2026,CUST-089,Pankaj Dubey,Male,53,Etawah,Uttar Pradesh,Civil Lines,Home & Kitchen,Non-Stick Fry Pan,Hawkins,2,1099,15,329.7,0,1868.3,Credit Card,Cancelled,,,5,2026
+ORD-1169,25-05-2026,CUST-001,Aarav Tiwari,Male,33,Mathura,Uttar Pradesh,Krishna Nagar,Beauty & Personal Care,Sunscreen SPF 50,Derma Co,2,499,20,199.6,40,838.4,UPI,Delivered,3,4,5,2026
+ORD-1170,26-05-2026,CUST-097,Aarav Gupta,Male,45,Firozabad,Uttar Pradesh,Suhag Nagar,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,1,420,5,21,40,439,Debit Card,Delivered,3,2,5,2026
+ORD-1171,28-05-2026,CUST-035,Pooja Jain,Female,32,Gwalior,Madhya Pradesh,City Centre,Home & Kitchen,Insulated Water Bottle,Milton,4,649,0,0,0,2596,UPI,Returned,5,3,5,2026
+ORD-1172,02-06-2026,CUST-059,Divya Verma,Female,18,Agra,Uttar Pradesh,Raja Ki Mandi,Groceries & Local Specialty,Organic Honey 500g,Dabur,1,320,20,64,50,306,Debit Card,Delivered,1,4,6,2026
+ORD-1173,04-06-2026,CUST-044,Ankit Chaudhary,Male,52,Etawah,Uttar Pradesh,Saifai,Home & Kitchen,Non-Stick Fry Pan,Hawkins,2,1099,5,109.9,0,2088.1,UPI,Delivered,2,4,6,2026
+ORD-1174,07-06-2026,CUST-068,Ananya Sharma,Female,39,Bharatpur,Rajasthan,Jawahar Nagar,Electronics,Smart Watch,Noise,2,2499,0,0,0,4998,UPI,Delivered,4,4,6,2026
+ORD-1175,19-06-2026,CUST-023,Mohit Dubey,Male,56,Agra,Uttar Pradesh,Raja Ki Mandi,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,2,699,5,69.9,60,1388.1,UPI,Delivered,3,5,6,2026
+ORD-1176,20-06-2026,CUST-100,Kajal Chauhan,Female,53,Agra,Uttar Pradesh,Raja Ki Mandi,Beauty & Personal Care,Sunscreen SPF 50,Derma Co,3,499,25,374.25,50,1172.75,UPI,Delivered,2,5,6,2026
+ORD-1177,21-06-2026,CUST-052,Gaurav Agarwal,Male,38,Hathras,Uttar Pradesh,Sasni,Electronics,Wireless Earbuds,boAt,5,1299,5,324.75,0,6170.25,Cash on Delivery,Shipped,4,,6,2026
+ORD-1178,22-06-2026,CUST-098,Siddharth Bansal,Male,21,Mathura,Uttar Pradesh,Maholi Road,Electronics,USB-C Fast Charger,OnePlus,1,999,25,249.75,50,799.25,Cash on Delivery,Delivered,2,4,6,2026
+ORD-1179,28-06-2026,CUST-032,Suresh Khandelwal,Male,53,Agra,Uttar Pradesh,Kamla Nagar,Fashion,Denim Jeans,Levi's,2,2299,0,0,0,4598,Cash on Delivery,Returned,6,2,6,2026
+ORD-1180,28-06-2026,CUST-096,Mohit Khandelwal,Male,43,Mathura,Uttar Pradesh,Krishna Nagar,Home & Kitchen,Electric Kettle 1.5L,Prestige,1,899,10,89.9,50,859.1,Debit Card,Delivered,5,5,6,2026
+ORD-1181,30-06-2026,CUST-049,Ananya Yadav,Female,42,Firozabad,Uttar Pradesh,Sadar Bazaar,Electronics,Wireless Mouse,Logitech,2,799,20,319.6,40,1318.4,UPI,Delivered,6,4,6,2026
+ORD-1182,01-07-2026,CUST-091,Kajal Bansal,Female,46,Agra,Uttar Pradesh,Dayalbagh,Electronics,Smart Watch,Noise,1,2499,15,374.85,0,2124.15,UPI,Delivered,2,2,7,2026
+ORD-1183,07-07-2026,CUST-101,Arjun Bansal,Male,34,Agra,Uttar Pradesh,Dayalbagh,Fashion,Running Shoes,Campus,2,1599,5,159.9,0,3038.1,UPI,Returned,6,2,7,2026
+ORD-1184,09-07-2026,CUST-112,Harsh Singh,Male,57,Agra,Uttar Pradesh,Bodla,Home & Kitchen,Mixer Grinder 500W,Bajaj,1,2499,0,0,0,2499,Cash on Delivery,Delivered,3,4,7,2026
+ORD-1185,10-07-2026,CUST-085,Priya Chaudhary,Female,41,Agra,Uttar Pradesh,Lohamandi,Fashion,Denim Jeans,Levi's,2,2299,15,689.7,0,3908.3,UPI,Delivered,2,5,7,2026
+ORD-1186,11-07-2026,CUST-098,Siddharth Bansal,Male,21,Mathura,Uttar Pradesh,Maholi Road,Electronics,Power Bank 20000mAh,Mi,1,1699,25,424.75,50,1324.25,Cash on Delivery,Shipped,3,,7,2026
+ORD-1187,17-07-2026,CUST-035,Pooja Jain,Female,32,Gwalior,Madhya Pradesh,City Centre,Electronics,Smart Watch,Noise,1,2499,0,0,0,2499,UPI,Delivered,4,3,7,2026
+ORD-1188,19-07-2026,CUST-040,Shruti Khandelwal,Female,44,Mathura,Uttar Pradesh,Krishna Nagar,Fashion,Cotton Kurta Set,Fabindia,1,1499,5,74.95,60,1484.05,Credit Card,Delivered,5,1,7,2026
+ORD-1189,20-07-2026,CUST-023,Mohit Dubey,Male,56,Agra,Uttar Pradesh,Raja Ki Mandi,Home & Kitchen,Mixer Grinder 500W,Bajaj,3,2499,15,1124.55,0,6372.45,Cash on Delivery,Delivered,1,4,7,2026
+ORD-1190,22-07-2026,CUST-107,Nitin Dubey,Male,55,Mathura,Uttar Pradesh,Civil Lines,Groceries & Local Specialty,Dal Moth Namkeen 1kg,Bikaji,1,380,10,38,60,402,UPI,Returned,3,1,7,2026
+ORD-1191,24-07-2026,CUST-045,Nitin Yadav,Male,35,Agra,Uttar Pradesh,Raja Ki Mandi,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,1,699,10,69.9,40,669.1,Debit Card,Delivered,2,4,7,2026
+ORD-1192,25-07-2026,CUST-051,Kavita Chaudhary,Female,36,Gwalior,Madhya Pradesh,Lashkar,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,2,699,10,139.8,40,1298.2,Debit Card,Delivered,5,5,7,2026
+ORD-1193,29-07-2026,CUST-114,Harsh Yadav,Male,21,Bharatpur,Rajasthan,Kumher Gate,Fashion,Running Shoes,Campus,2,1599,5,159.9,0,3038.1,Cash on Delivery,Delivered,6,2,7,2026
+ORD-1194,02-08-2026,CUST-017,Neha Chaudhary,Female,54,Agra,Uttar Pradesh,Shahganj,Electronics,Smart Watch,Noise,4,2499,15,1499.4,0,8496.6,UPI,Delivered,1,5,8,2026
+ORD-1195,02-08-2026,CUST-088,Kavita Chaudhary,Female,44,Aligarh,Uttar Pradesh,Dodhpur,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,2,799,25,399.5,50,1248.5,UPI,Delivered,4,1,8,2026
+ORD-1196,06-08-2026,CUST-106,Divya Bansal,Female,44,Agra,Uttar Pradesh,Sanjay Place,Electronics,Bluetooth Speaker,JBL,4,1999,10,799.6,0,7196.4,Net Banking,Delivered,2,4,8,2026
+ORD-1197,11-08-2026,CUST-055,Mohit Gupta,Male,54,Firozabad,Uttar Pradesh,Suhag Nagar,Fashion,Denim Jeans,Levi's,2,2299,0,0,0,4598,Debit Card,Returned,5,1,8,2026
+ORD-1198,13-08-2026,CUST-108,Mohit Khandelwal,Male,18,Hathras,Uttar Pradesh,Sikandra Rao,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,4,799,15,479.4,0,2716.6,Debit Card,Delivered,2,5,8,2026
+ORD-1199,16-08-2026,CUST-014,Rahul Jain,Male,28,Agra,Uttar Pradesh,Raja Ki Mandi,Fashion,Cotton Kurta Set,Fabindia,5,1499,25,1873.75,0,5621.25,UPI,Delivered,2,4,8,2026
+ORD-1200,18-08-2026,CUST-060,Vikram Chaudhary,Male,50,Agra,Uttar Pradesh,Sikandra,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,4,799,0,0,0,3196,UPI,Delivered,3,4,8,2026
+ORD-1201,23-08-2026,CUST-082,Deepak Agarwal,Male,24,Aligarh,Uttar Pradesh,Quarsi,Home & Kitchen,Insulated Water Bottle,Milton,1,649,10,64.9,60,644.1,Credit Card,Shipped,3,,8,2026
+ORD-1202,24-08-2026,CUST-008,Pooja Rathore,Female,40,Dholpur,Rajasthan,Purani Chhavni,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,3,799,15,359.55,0,2037.45,Cash on Delivery,Delivered,6,3,8,2026
+ORD-1203,25-08-2026,CUST-045,Nitin Yadav,Male,35,Agra,Uttar Pradesh,Raja Ki Mandi,Fashion,Running Shoes,Campus,2,1599,10,319.8,0,2878.2,UPI,Delivered,3,3,8,2026
+ORD-1204,25-08-2026,CUST-054,Rahul Verma,Male,56,Etawah,Uttar Pradesh,Civil Lines,Electronics,Wireless Mouse,Logitech,2,799,5,79.9,0,1518.1,Cash on Delivery,Returned,3,3,8,2026
+ORD-1205,26-08-2026,CUST-039,Sakshi Chaudhary,Female,52,Aligarh,Uttar Pradesh,Ramghat Road,Fashion,Denim Jeans,Levi's,4,2299,20,1839.2,0,7356.8,Credit Card,Delivered,4,5,8,2026
+ORD-1206,01-09-2026,CUST-079,Ankit Dubey,Male,39,Mathura,Uttar Pradesh,Dampier Nagar,Beauty & Personal Care,Perfume EDP 100ml,Bella Vita,2,799,0,0,0,1598,Debit Card,Returned,5,2,9,2026
+ORD-1207,03-09-2026,CUST-078,Aarti Mishra,Female,32,Agra,Uttar Pradesh,Dayalbagh,Home & Kitchen,Insulated Water Bottle,Milton,4,649,15,389.4,0,2206.6,Cash on Delivery,Delivered,1,3,9,2026
+ORD-1208,04-09-2026,CUST-049,Ananya Yadav,Female,42,Firozabad,Uttar Pradesh,Sadar Bazaar,Electronics,USB-C Fast Charger,OnePlus,3,999,10,299.7,0,2697.3,Net Banking,Delivered,4,5,9,2026
+ORD-1209,06-09-2026,CUST-118,Shruti Verma,Female,59,Agra,Uttar Pradesh,Sanjay Place,Electronics,USB-C Fast Charger,OnePlus,1,999,0,0,60,1059,UPI,Delivered,1,5,9,2026
+ORD-1210,12-09-2026,CUST-042,Kajal Agarwal,Female,61,Mathura,Uttar Pradesh,Civil Lines,Electronics,Power Bank 20000mAh,Mi,3,1699,5,254.85,0,4842.15,Debit Card,Delivered,6,5,9,2026
+ORD-1211,13-09-2026,CUST-117,Arjun Sharma,Male,52,Bharatpur,Rajasthan,Ranjit Nagar,Home & Kitchen,Air Tight Container Set,Cello,1,799,0,0,50,849,UPI,Delivered,4,5,9,2026
+ORD-1212,17-09-2026,CUST-011,Pankaj Verma,Male,32,Agra,Uttar Pradesh,Tajganj,Fashion,Denim Jeans,Levi's,2,2299,20,919.6,0,3678.4,Cash on Delivery,Delivered,3,3,9,2026
+ORD-1213,17-09-2026,CUST-073,Manish Gupta,Male,40,Agra,Uttar Pradesh,Bodla,Fashion,Women's Tote Bag,Baggit,2,1899,10,379.8,0,3418.2,Cash on Delivery,Delivered,2,4,9,2026
+ORD-1214,25-09-2026,CUST-097,Aarav Gupta,Male,45,Firozabad,Uttar Pradesh,Suhag Nagar,Home & Kitchen,Mixer Grinder 500W,Bajaj,1,2499,15,374.85,0,2124.15,Credit Card,Cancelled,,,9,2026
+ORD-1215,25-09-2026,CUST-022,Suresh Yadav,Male,61,Agra,Uttar Pradesh,Lohamandi,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,2,420,10,84,60,816,Debit Card,Cancelled,,,9,2026
+ORD-1216,28-09-2026,CUST-073,Manish Gupta,Male,40,Agra,Uttar Pradesh,Bodla,Electronics,Wireless Earbuds,boAt,4,1299,10,519.6,0,4676.4,Cash on Delivery,Delivered,3,5,9,2026
+ORD-1217,29-09-2026,CUST-099,Amit Bansal,Male,26,Agra,Uttar Pradesh,Raja Ki Mandi,Electronics,USB-C Fast Charger,OnePlus,1,999,0,0,60,1059,Credit Card,Delivered,3,5,9,2026
+ORD-1218,08-10-2026,CUST-004,Gaurav Chaudhary,Male,59,Firozabad,Uttar Pradesh,Jalesar Road,Electronics,USB-C Fast Charger,OnePlus,1,999,5,49.95,40,989.05,UPI,Delivered,3,3,10,2026
+ORD-1219,09-10-2026,CUST-057,Komal Chaudhary,Female,60,Agra,Uttar Pradesh,Shahganj,Fashion,Running Shoes,Campus,1,1599,10,159.9,50,1489.1,UPI,Delivered,3,4,10,2026
+ORD-1220,11-10-2026,CUST-095,Arjun Verma,Male,47,Hathras,Uttar Pradesh,Mursan Gate,Electronics,Wireless Earbuds,boAt,5,1299,5,324.75,0,6170.25,UPI,Shipped,1,,10,2026
+ORD-1221,11-10-2026,CUST-098,Siddharth Bansal,Male,21,Mathura,Uttar Pradesh,Maholi Road,Electronics,Wireless Mouse,Logitech,3,799,0,0,0,2397,UPI,Shipped,1,,10,2026
+ORD-1222,23-10-2026,CUST-070,Amit Verma,Male,62,Mainpuri,Uttar Pradesh,Civil Lines,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,1,699,15,104.85,40,634.15,UPI,Delivered,5,5,10,2026
+ORD-1223,23-10-2026,CUST-045,Nitin Yadav,Male,35,Agra,Uttar Pradesh,Raja Ki Mandi,Home & Kitchen,Electric Kettle 1.5L,Prestige,1,899,5,44.95,40,894.05,UPI,Delivered,1,3,10,2026
+ORD-1224,26-10-2026,CUST-065,Deepak Mishra,Male,56,Agra,Uttar Pradesh,Dayalbagh,Home & Kitchen,Non-Stick Fry Pan,Hawkins,1,1099,10,109.9,40,1029.1,UPI,Returned,5,1,10,2026
+ORD-1225,26-10-2026,CUST-016,Manish Agarwal,Male,38,Agra,Uttar Pradesh,Lohamandi,Electronics,LED Desk Lamp,Philips,1,1199,15,179.85,40,1059.15,Cash on Delivery,Delivered,2,3,10,2026
+ORD-1226,26-10-2026,CUST-029,Karan Khandelwal,Male,19,Firozabad,Uttar Pradesh,Sadar Bazaar,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,1,599,10,59.9,60,599.1,Credit Card,Delivered,5,5,10,2026
+ORD-1227,02-11-2026,CUST-053,Arjun Yadav,Male,21,Gwalior,Madhya Pradesh,DD Nagar,Electronics,Smart Watch,Noise,2,2499,10,499.8,0,4498.2,Cash on Delivery,Delivered,2,5,11,2026
+ORD-1228,04-11-2026,CUST-020,Nidhi Dubey,Female,41,Agra,Uttar Pradesh,Dayalbagh,Groceries & Local Specialty,Cold Pressed Mustard Oil 2L,Fortune,3,420,0,0,40,1300,Credit Card,Delivered,1,3,11,2026
+ORD-1229,06-11-2026,CUST-006,Rahul Chauhan,Male,39,Agra,Uttar Pradesh,Sikandra,Home & Kitchen,Insulated Water Bottle,Milton,1,649,20,129.8,50,569.2,Cash on Delivery,Delivered,2,5,11,2026
+ORD-1230,08-11-2026,CUST-034,Swati Rathore,Female,46,Gwalior,Madhya Pradesh,DD Nagar,Groceries & Local Specialty,Agra Petha Gift Box,Panchhi,2,450,10,90,40,850,Credit Card,Delivered,3,4,11,2026
+ORD-1231,10-11-2026,CUST-012,Komal Bansal,Female,58,Gwalior,Madhya Pradesh,Morar,Electronics,Smart Watch,Noise,1,2499,5,124.95,0,2374.05,UPI,Delivered,6,3,11,2026
+ORD-1232,13-11-2026,CUST-046,Vikram Bansal,Male,53,Aligarh,Uttar Pradesh,Civil Lines,Electronics,LED Desk Lamp,Philips,2,1199,5,119.9,0,2278.1,UPI,Delivered,5,2,11,2026
+ORD-1233,15-11-2026,CUST-068,Ananya Sharma,Female,39,Bharatpur,Rajasthan,Jawahar Nagar,Fashion,Running Shoes,Campus,3,1599,0,0,0,4797,Net Banking,Delivered,2,3,11,2026
+ORD-1234,16-11-2026,CUST-072,Pankaj Rathore,Male,20,Agra,Uttar Pradesh,Shahganj,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,1,699,10,69.9,40,669.1,UPI,Delivered,2,5,11,2026
+ORD-1235,18-11-2026,CUST-043,Rohan Dubey,Male,39,Agra,Uttar Pradesh,Tajganj,Electronics,Wireless Earbuds,boAt,4,1299,10,519.6,0,4676.4,Cash on Delivery,Delivered,2,3,11,2026
+ORD-1236,20-11-2026,CUST-048,Nitin Khandelwal,Male,48,Firozabad,Uttar Pradesh,Suhag Nagar,Electronics,Wireless Mouse,Logitech,2,799,0,0,0,1598,UPI,Delivered,4,4,11,2026
+ORD-1237,20-11-2026,CUST-098,Siddharth Bansal,Male,21,Mathura,Uttar Pradesh,Maholi Road,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,1,699,0,0,60,759,UPI,Shipped,1,,11,2026
+ORD-1238,24-11-2026,CUST-111,Priya Dubey,Female,39,Agra,Uttar Pradesh,Lohamandi,Home & Kitchen,Air Tight Container Set,Cello,3,799,0,0,0,2397,UPI,Delivered,3,5,11,2026
+ORD-1239,25-11-2026,CUST-074,Kavita Jain,Female,28,Bharatpur,Rajasthan,Jawahar Nagar,Fashion,Denim Jeans,Levi's,1,2299,10,229.9,0,2069.1,Credit Card,Delivered,5,4,11,2026
+ORD-1240,26-11-2026,CUST-037,Vikram Agarwal,Male,32,Agra,Uttar Pradesh,Tajganj,Home & Kitchen,Air Tight Container Set,Cello,1,799,5,39.95,60,819.05,Net Banking,Delivered,2,5,11,2026
+ORD-1241,04-12-2026,CUST-055,Mohit Gupta,Male,54,Firozabad,Uttar Pradesh,Suhag Nagar,Beauty & Personal Care,Vitamin C Face Serum,Minimalist,1,599,20,119.8,50,529.2,Cash on Delivery,Delivered,5,5,12,2026
+ORD-1242,05-12-2026,CUST-010,Aarti Chaudhary,Female,22,Aligarh,Uttar Pradesh,Civil Lines,Fashion,Men's Casual Shirt,Peter England,1,1199,15,179.85,50,1069.15,Net Banking,Returned,6,2,12,2026
+ORD-1243,08-12-2026,CUST-055,Mohit Gupta,Male,54,Firozabad,Uttar Pradesh,Suhag Nagar,Groceries & Local Specialty,Basmati Rice 5kg,India Gate,1,699,5,34.95,50,714.05,UPI,Returned,4,2,12,2026
+ORD-1244,08-12-2026,CUST-098,Siddharth Bansal,Male,21,Mathura,Uttar Pradesh,Maholi Road,Electronics,Smart Watch,Noise,1,2499,10,249.9,0,2249.1,Credit Card,Delivered,3,5,12,2026
+ORD-1245,15-12-2026,CUST-014,Rahul Jain,Male,28,Agra,Uttar Pradesh,Raja Ki Mandi,Home & Kitchen,Non-Stick Fry Pan,Hawkins,3,1099,0,0,0,3297,Cash on Delivery,Delivered,3,5,12,2026
+ORD-1246,15-12-2026,CUST-086,Karan Saxena,Male,60,Agra,Uttar Pradesh,Tajganj,Home & Kitchen,Insulated Water Bottle,Milton,4,649,0,0,0,2596,Credit Card,Cancelled,,,12,2026
+ORD-1247,17-12-2026,CUST-057,Komal Chaudhary,Female,60,Agra,Uttar Pradesh,Shahganj,Fashion,Denim Jeans,Levi's,4,2299,10,919.6,0,8276.4,Debit Card,Delivered,1,3,12,2026
+ORD-1248,18-12-2026,CUST-038,Karan Verma,Male,50,Agra,Uttar Pradesh,Dayalbagh,Beauty & Personal Care,Beard Trimmer,Mi,1,1399,10,139.9,40,1299.1,Credit Card,Delivered,3,4,12,2026
+ORD-1249,19-12-2026,CUST-117,Arjun Sharma,Male,52,Bharatpur,Rajasthan,Ranjit Nagar,Beauty & Personal Care,Beard Trimmer,Mi,2,1399,5,139.9,0,2658.1,Debit Card,Delivered,5,2,12,2026
+ORD-1250,20-12-2026,CUST-102,Sakshi Jain,Female,35,Aligarh,Uttar Pradesh,Dodhpur,Home & Kitchen,Mixer Grinder 500W,Bajaj,1,2499,10,249.9,0,2249.1,UPI,Delivered,6,2,12,2026
